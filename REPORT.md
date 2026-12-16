@@ -1,5 +1,7 @@
 ﻿# Week 7 · Phân loại hoa Iris và so sánh các phương pháp AI
 
+GitHub: [Reno-rgb/Week7](https://github.com/Reno-rgb/Week7)
+
 Tài liệu UET.AI2010 ghi “Buổi 8” trong README và trang đầu PDF. Tên bài nộp giữ theo Week 7 của gói được giao.
 
 ## 1. Mục tiêu
